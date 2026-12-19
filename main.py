@@ -1,7 +1,7 @@
 """Two Hours Late, One Perfect Excuse: writes one excuse text to /output/entry.txt."""
 from pathlib import Path
 
-LINE = "So sorry — my alarm went off, I snoozed it in my sleep, and apparently negotiated a two-hour extension with myself. On my way now."
+LINE = "Sorry I'm two hours late — my alarm rang, I negotiated a snooze in my sleep, and somehow signed myself a two-hour extension. Coffee's on me."
 
 def main():
     out = Path("/output")
